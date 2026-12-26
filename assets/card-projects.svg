@@ -14,7 +14,7 @@
 @keyframes wave{0%{opacity:.8}9%{opacity:1}70%{opacity:1}100%{opacity:.8}}
 @keyframes draw{0%{stroke-dashoffset:100}18%{stroke-dashoffset:0}
   90%{stroke-dashoffset:0}100%{stroke-dashoffset:100}}
-@keyframes scan{0%{transform:translateY(-44px)}100%{transform:translateY(214px)}}
+@keyframes scan{0%{transform:translateY(-48px)}100%{transform:translateY(248px)}}
 @keyframes scanner{0%{transform:translateX(-96px)}100%{transform:translateX(var(--sw))}}
 @keyframes pushbar{0%{transform:scaleX(0);opacity:1}60%{transform:scaleX(1);opacity:1}
   88%{transform:scaleX(1);opacity:1}96%{transform:scaleX(1);opacity:0}
